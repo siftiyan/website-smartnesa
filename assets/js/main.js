@@ -3,7 +3,7 @@ Theme Name: Niotech
 Author: Gramentheme
 Author URI: https://themeforest.net/user/gramentheme
 Version: 1.0.0 
-Description: Smartnesa <
+Description: fastrackedu <
 
 -------------------------------------------------------------------
 JS TABLE OF CONTENTS

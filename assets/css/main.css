@@ -3,7 +3,7 @@ Theme Name: Niotech
 Author: Gramentheme
 Author URI: https://themeforest.net/user/gramentheme
 Version: 1.0.0 
-Description: Smartnesa <
+Description: fastrackedu <
 
 -------------------------------------------------------------------
  CSS TABLE OF CONTENTS
@@ -54,25 +54,31 @@ Description: Smartnesa <
 @import url("https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
 :root {
-  --body: #fff;
-  --black: #000;
-  --white: #fff;
-  --theme: #7444FD;
-  --theme2: #F9F3EF;
-  --theme3: #FAF8FF;
-  --title: #282C32;
-  --header: #282C32;
-  --orange: #e78c45;
-  --text: #858585;
-  --text2: #cbcbcb;
-  --border: #E6E6E6;
-  --border-2: #F1F1F1;
-  --border-3: #D8D8D8;
-  --border-4: #E0E0E0;
-  --border-5: #565656;
-  --bg-1: #161921;
-  --bg-2: #F6F7FF;
-  --box-shadow: 0px 4px 25px 0px rgba(0, 0, 0, 0.06);
+  --body: #ffffff;
+  --black: #000000;
+  --white: #ffffff;
+  
+  /* Palet Baru sesuai Brosur Fastrack.Edu */
+  --theme: #3898D5;          /* Biru Cerah Utama */
+  --theme-hover: #2B7CB0;    /* Biru Lebih Gelap saat Hover */
+  --theme2: #FEF3C7;         /* Kuning Pastel / Soft Gold Badge */
+  --theme3: #F0F8FF;         /* Biru Es / Soft Ice Blue Background */
+  
+  --title: #0F172A;          /* Navy Gelap Pekat untuk Judul/Heading */
+  --header: #0F172A;
+  --orange: #D97706;         /* Aksen Kuning Emas Tua / Orange Badge */
+  --accent-red: #EF4444;     /* Aksen Merah Badge "NEW" */
+  
+  --text: #64748B;           /* Abu-abu Slate Modern (lebih bersih dari #858585) */
+  --text2: #94A3B8;
+  --border: #E2E8F0;
+  --border-2: #F1F5F9;
+  --border-3: #CBD5E1;
+  --border-4: #E2E8F0;
+  --border-5: #64748B;
+  --bg-1: #0F172A;          /* Dark Slate untuk Offcanvas / Footer */
+  --bg-2: #F8FAFC;
+  --box-shadow: 0px 4px 25px 0px rgba(56, 152, 213, 0.08);
 }
 
 /* 03.Typography */
@@ -4770,6 +4776,82 @@ input.main-search-input::placeholder {
   }
 }
 
+/* 1. Header Sticky (Sebelumnya ungu gelap #2b00a5) */
+.sticky.header-1 {
+  padding: 0 10px;
+  background-color: #1E293B; /* Navy Gelap Elegan */
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.15);
+}
+
+.sticky.header-1 .header-main .main-menu ul li a {
+  color: #ffffff !important;
+}
+
+.sticky.header-1 .header-main .main-menu ul li a:hover,
+.sticky.header-1 .header-main .main-menu ul li a.active {
+  color: var(--theme) !important; /* Biru langit saat hover */
+}
+
+/* 2. Subtitle Badge (Sebelumnya background ungu transparan) */
+.section-title .subtitle,
+.intro-wrapper.style1 .intro-content .intro-section-title .intro-subtitle {
+  background: #E0F2FE; /* Biru muda lembut */
+  color: #0284C7;
+  font-weight: 600;
+}
+
+.intro-wrapper.style1 .intro-content .intro-section-title .intro-subtitle span {
+  background: var(--theme);
+  color: var(--white);
+}
+
+/* 3. Icon Box Gradient (Sebelumnya ungu-biru tua) */
+.icon-box.style1 {
+  background: linear-gradient(135deg, #53B5E8 0%, #2563EB 100%);
+}
+
+.icon-box.style3 {
+  background: linear-gradient(135deg, rgba(83, 181, 232, 0.2) 0%, rgba(37, 99, 235, 0.2) 100%);
+}
+
+/* 4. Feature Provide / Box Penugasan Bab (Sebelumnya background #E4E6FF) */
+.feature-provide-box-items {
+  background: #F0F8FF;
+  border: 1px solid #BAE6FD;
+}
+
+.feature-provide-box-items:hover {
+  background-color: var(--theme);
+}
+
+/* 5. Tag Meta / Kategori Blog & Feature Badge (Mirip badge kuning brosur) */
+.blog-card.style1 .body .tag-meta {
+  background: #FEF3C7;
+  color: #B45309;
+  font-weight: 600;
+}
+
+/* 6. Step Badge di Tahapan Belajar */
+.work-process-box.style1 .step {
+  background: #E0F2FE;
+  color: #0369A1;
+}
+
+/* 7. Footer Box Kontak */
+.footer-widgets-wrapper.style1 .single-footer-widget .contact-box {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+}
+
+.footer-widgets-wrapper.style1 .single-footer-widget .contact-box .subtitle {
+  color: #0284C7;
+}
+
+/* 8. Tombol Modal Popup */
+.popup-btn {
+  background-image: linear-gradient(135deg, #3898D5, #0284C7);
+  box-shadow: 0 10px 25px rgba(2, 132, 199, 0.35);
+}
 
 .sticky.header-2 {
   padding: 0 10px;
